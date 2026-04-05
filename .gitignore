@@ -1,0 +1,17 @@
+# Binários
+monday-tui
+bin/
+
+# Go
+vendor/
+
+# DB
+*.db
+*.db-journal
+
+# Config
+.env
+config.yaml
+
+# OS
+.DS_Store

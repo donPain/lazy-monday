@@ -2,11 +2,11 @@
 
 > A keyboard-first terminal UI for monday.com, inspired by `k9s` and `lazygit`.
 
-[![Stars](https://img.shields.io/github/stars/eduardopaino/monday-tui?style=for-the-badge)](https://github.com/eduardopaino/monday-tui/stargazers)
-[![Forks](https://img.shields.io/github/forks/eduardopaino/monday-tui?style=for-the-badge)](https://github.com/eduardopaino/monday-tui/network/members)
-[![Issues](https://img.shields.io/github/issues/eduardopaino/monday-tui?style=for-the-badge)](https://github.com/eduardopaino/monday-tui/issues)
-[![Go Version](https://img.shields.io/github/go-mod/go-version/eduardopaino/monday-tui?style=for-the-badge)](https://github.com/eduardopaino/monday-tui)
-[![Last Commit](https://img.shields.io/github/last-commit/eduardopaino/monday-tui?style=for-the-badge)](https://github.com/eduardopaino/monday-tui/commits/main)
+[![Stars](https://img.shields.io/github/stars/donPain/lazy-monday?style=for-the-badge)](https://github.com/donPain/lazy-monday/stargazers)
+[![Forks](https://img.shields.io/github/forks/donPain/lazy-monday?style=for-the-badge)](https://github.com/donPain/lazy-monday/network/members)
+[![Issues](https://img.shields.io/github/issues/donPain/lazy-monday?style=for-the-badge)](https://github.com/donPain/lazy-monday/issues)
+[![Go Version](https://img.shields.io/github/go-mod/go-version/donPain/lazy-monday?style=for-the-badge)](https://github.com/donPain/lazy-monday)
+[![Last Commit](https://img.shields.io/github/last-commit/donPain/lazy-monday?style=for-the-badge)](https://github.com/donPain/lazy-monday/commits/main)
 
 `lazy-monday` is an open source TUI for browsing boards, finding items assigned to you, and tracking work from the terminal using the monday.com GraphQL API.
 
@@ -153,7 +153,7 @@ Additional implementation notes live in:
 
 ## 📈 Repository Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=eduardopaino/monday-tui&type=Date)](https://www.star-history.com/#eduardopaino/monday-tui&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=donPain/lazy-monday&type=Date)](https://www.star-history.com/#donPain/lazy-monday&Date)
 
 ---
 
@@ -190,4 +190,3 @@ Built with:
 ## Disclaimer
 
 This project is **not affiliated with monday.com**. It is an independent open source client built on top of the public API.
-# lazy-monday
